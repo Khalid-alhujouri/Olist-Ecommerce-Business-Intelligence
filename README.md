@@ -35,3 +35,17 @@ Download `Olist-Ecommerce-Business-Intelligence.pbix` and open it in Microsoft P
 
 ## Limitations
 This is a historical portfolio analysis, not an audited financial report. Product value and payment value represent different measures; recorded product value includes items across order statuses unless filtered. The final reporting model and all measures have not been independently recalculated. Check source dataset licensing and redistribution permissions before publishing the embedded data publicly.
+## Dashboard Preview
+
+### 1. Sales Performance Overview
+
+![Sales Overview](Sales%20Overview.png)
+
+### 2. Product & Customer Analysis
+
+![Product and Customer Analysis](Product%20%26%20Customer%20Analysis.png)
+
+### 3. Logistics & Customer Experience
+
+![Logistics and Customer Experience](Logistics%20%26%20Customer%20Experience.png)
+
